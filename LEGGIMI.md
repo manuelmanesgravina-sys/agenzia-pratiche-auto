@@ -25,6 +25,7 @@ Tutti i segnaposto sono tra parentesi quadre `[ ... ]` in **index.html**. Cerca 
 ## Prima di mettere online
 
 - **Modulo contatti**: ora valida i campi e mostra la conferma, ma **non invia niente**. Va collegato a un servizio (es. Formspree o simili) in `js/main.js`, nel punto segnato `shortcut:`.
+- **Motori di ricerca**: la demo ha `<meta name="robots" content="noindex, nofollow">` in `index.html`. Va tolto quando il sito vero va online.
 - **Privacy**: serve una pagina privacy policy, da collegare nel footer e accanto alla casella del consenso.
 - **Foto**: sono foto Unsplash gratuite anche per uso commerciale (fonti in CREDITI.md). Mostrano marche famose: per un'agenzia va bene come "auto che seguiamo", ma non bisogna far intendere collaborazioni ufficiali con le case.
 
