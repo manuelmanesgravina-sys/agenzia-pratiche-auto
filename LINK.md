@@ -1,7 +1,8 @@
 # Agenzia pratiche auto – Langhe Website
 
 - **Progetto:** sito vetrina (preview) per un'agenzia di pratiche auto
-- **Demo online:** https://manuelmanesgravina-sys.github.io/agenzia-pratiche-auto/
+- **Demo online (GitHub Pages):** https://manuelmanesgravina-sys.github.io/agenzia-pratiche-auto/
+- **Demo online (Netlify):** https://agenzia-pratiche-auto-demo.netlify.app (deploy manuale con `npx netlify-cli deploy --dir <cartella> --prod`, progetto `agenzia-pratiche-auto-demo`)
 - **Repository:** https://github.com/manuelmanesgravina-sys/agenzia-pratiche-auto (pubblico, per GitHub Pages gratuito)
 - **Data:** 29/11/2026
 - **Cartella locale:** `C:\Users\manue\agenzia-pratiche-auto`
