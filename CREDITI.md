@@ -8,9 +8,11 @@ Il logo dell'agenzia (`img/logo.svg`) è disegnato da zero per questo sito.
 
 ## Atmosfera (hero, banner, galleria)
 
+Dal 02/12/2026 (tema "da casa"): l'hero usa `galleria-mercedes-coupe.webp` (luce calda tra i pini) al posto della Porsche sulla neve, che è stata tolta. La sezione "Perché sceglierci" riusa tre foto dei servizi come cornici: vanno sostituite con foto vere dello studio appena arrivano.
+
+
 | File | Auto | Fotografo | Pagina originale |
 |---|---|---|---|
-| hero-porsche-911.webp, hero-porsche-911-mobile.webp | Porsche 911 GT3 bianca | Laurent Perren | https://unsplash.com/photos/NeH9w4CdmnA |
 | banner-ferrari.webp | Ferrari F40 rossa | Adrian Newell | https://unsplash.com/photos/6So_bn4FW_w |
 | galleria-porsche-911.webp | Porsche 911 GT2 RS grigia | nader saremi | https://unsplash.com/photos/xloGE5p3qws |
 | galleria-ferrari-458.webp | Ferrari F8 Tributo rossa | Lance Asper | https://unsplash.com/photos/Wl6OeSGyOf4 |

@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <!-- Targa stilizzata con spunta: pratica completata. Bordo bianco disegnato per ultimo: si legge su fondo scuro e chiaro -->
-  <defs><clipPath id="t"><rect x="1.5" y="7.5" width="37" height="25" rx="6"/></clipPath></defs>
-  <rect x="1.5" y="7.5" width="37" height="25" rx="6" fill="#1638a8"/>
-  <rect x="0" y="6" width="10" height="28" fill="#0a1430" clip-path="url(#t)"/>
-  <circle cx="5.75" cy="14" r="1.6" fill="#ff8a1f"/>
-  <path d="M15.5 20.5l4.5 4.5 9-9.5" fill="none" stroke="#ff8a1f" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="1.5" y="7.5" width="37" height="25" rx="6" fill="none" stroke="#fff" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Favicon provvisorio: cerchio verde con monogramma crema e puntini rosso-arancio -->
+  <circle cx="24" cy="24" r="24" fill="#2f4a33"/>
+  <path d="M14 7A19 19 0 0 0 14 41" fill="none" stroke="#e8643c" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0 4.6"/>
+  <circle cx="25" cy="24" r="14" fill="#f6f1e7"/>
+  <text x="25" y="28.3" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="11.5" fill="#2f4a33">CSR</text>
 </svg>

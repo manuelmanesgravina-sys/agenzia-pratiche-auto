@@ -1,7 +1,7 @@
 # Sito vetrina – Agenzia pratiche auto (preview)
 
 Apri **index.html** con un doppio clic. Non serve installare niente: le librerie (GSAP e Lenis, per comparse e scorrimento fluido) sono già nella cartella `vendor/` e le foto in `img/foto/`.
-Serve internet solo per il font (senza, usa quello di sistema) e per la mappa.
+Serve internet solo per i font (Fraunces per i titoli, Nunito Sans per il testo; senza, usa quelli di sistema) e per la mappa.
 
 ## Da personalizzare dopo l'incontro
 
@@ -17,10 +17,10 @@ Tutti i segnaposto sono tra parentesi quadre `[ ... ]` in **index.html**. Cerca 
 | Orari | `index.html`, tabella "Orari" |
 | Numeri dell'hero (pratiche/anno, anni) | `index.html`, `hero__badges` |
 | P.IVA | `index.html`, footer |
-| Logo | sostituisci `img/logo.svg` (e `img/favicon.svg`) |
+| Logo | `img/logo.svg` e `img/favicon.svg` sono un ridisegno provvisorio del logo dello studio: sostituirli con il file vettoriale originale |
 | Foto | `img/foto/` (WebP). Se ne cambi una, aggiorna anche **CREDITI.md** |
 | Recensioni | `index.html`, sezione "Recensioni": **sono esempi, vanno sostituite con recensioni vere prima della pubblicazione** |
-| Colori | `css/style.css`, in alto (`--navy`, `--blue`, `--accent`, `--light`) |
+| Colori | `css/style.css`, in alto (`--green`, `--cream`, `--accent`, `--accent-btn`) |
 
 ## Prima di mettere online
 
